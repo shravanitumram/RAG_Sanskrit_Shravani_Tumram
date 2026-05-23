@@ -1,0 +1,8 @@
+# Ignore the Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore local database cache data
+.chroma/
